@@ -1064,5 +1064,30 @@
       "18227286541343355"
     ],
     "permalink": "https://www.instagram.com/reel/DhCnTQKNcFI/"
+  },
+  "2026-12-18-feed": {
+    "publishedAt": "2026-12-18T07:11:45.298Z",
+    "kind": "feed",
+    "mediaIds": [
+      "17922997287344528"
+    ],
+    "permalink": "https://www.instagram.com/p/DhFL-s5EWhb/"
+  },
+  "2026-12-18-story": {
+    "publishedAt": "2026-12-18T07:12:04.355Z",
+    "kind": "story",
+    "mediaIds": [
+      "17901093264616007",
+      "18206570644383493"
+    ],
+    "permalink": null
+  },
+  "2026-12-18-reel": {
+    "publishedAt": "2026-12-18T07:12:53.513Z",
+    "kind": "reel",
+    "mediaIds": [
+      "17991890214168511"
+    ],
+    "permalink": "https://www.instagram.com/reel/DhFMDBkMeCh/"
   }
 }
