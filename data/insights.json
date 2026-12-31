@@ -2025,10 +2025,44 @@
       "comments": 0,
       "saved": 0,
       "shares": 0
+    },
+    "2026-12-31-feed": {
+      "mediaId": "18123433543810642",
+      "kind": "feed",
+      "fetchedAt": "2026-12-31T07:13:46.582Z",
+      "publishedAt": "2026-12-31T07:12:40.254Z",
+      "permalink": "https://www.instagram.com/p/Dhmqa1vFrB7/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
+    },
+    "2026-12-31-story": {
+      "mediaId": "18011831168793630",
+      "kind": "story",
+      "fetchedAt": "2026-12-31T07:13:46.800Z",
+      "publishedAt": "2026-12-31T07:12:57.137Z",
+      "permalink": null,
+      "reach": 0,
+      "replies": 0,
+      "shares": 0
+    },
+    "2026-12-31-reel": {
+      "mediaId": "18114088976194125",
+      "kind": "reel",
+      "fetchedAt": "2026-12-31T07:13:47.033Z",
+      "publishedAt": "2026-12-31T07:13:45.484Z",
+      "permalink": "https://www.instagram.com/reel/DhmqeykRa9C/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
     }
   },
   "username": "konkursnorge",
-  "updatedAt": "2026-12-31T06:51:35.900Z",
+  "updatedAt": "2026-12-31T07:13:47.033Z",
   "profile": {
     "name": "Konkurs-Norge",
     "bio": 121,
@@ -2036,7 +2070,7 @@
     "website": false,
     "follows": 12,
     "followers": 12,
-    "media": 82,
-    "checkedAt": "2026-12-31T06:51:30.305Z"
+    "media": 83,
+    "checkedAt": "2026-12-31T07:13:46.305Z"
   }
 }
