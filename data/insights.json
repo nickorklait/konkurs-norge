@@ -2101,10 +2101,44 @@
       "comments": 0,
       "saved": 0,
       "shares": 0
+    },
+    "2027-01-02-feed": {
+      "mediaId": "18158420434557006",
+      "kind": "feed",
+      "fetchedAt": "2027-01-02T07:12:58.305Z",
+      "publishedAt": "2027-01-02T07:12:01.479Z",
+      "permalink": "https://www.instagram.com/p/Dhrz7-CGwgJ/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
+    },
+    "2027-01-02-story": {
+      "mediaId": "17993428829882327",
+      "kind": "story",
+      "fetchedAt": "2027-01-02T07:12:58.484Z",
+      "publishedAt": "2027-01-02T07:12:24.633Z",
+      "permalink": null,
+      "reach": 0,
+      "replies": 0,
+      "shares": 0
+    },
+    "2027-01-02-reel": {
+      "mediaId": "18123321566101707",
+      "kind": "reel",
+      "fetchedAt": "2027-01-02T07:12:58.675Z",
+      "publishedAt": "2027-01-02T07:12:57.622Z",
+      "permalink": "https://www.instagram.com/reel/Dhr0A41PEr-/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
     }
   },
   "username": "konkursnorge",
-  "updatedAt": "2027-01-02T06:52:07.972Z",
+  "updatedAt": "2027-01-02T07:12:58.675Z",
   "profile": {
     "name": "Konkurs-Norge",
     "bio": 121,
@@ -2112,7 +2146,7 @@
     "website": false,
     "follows": 12,
     "followers": 12,
-    "media": 84,
-    "checkedAt": "2027-01-02T06:52:02.201Z"
+    "media": 85,
+    "checkedAt": "2027-01-02T07:12:58.146Z"
   }
 }
